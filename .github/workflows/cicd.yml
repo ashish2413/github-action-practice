@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Running test cases
-        run: ehco "Testing the app"
+        run: echo "Testing the app"
   deploy:
     runs-on: ubuntu-latest
     steps:

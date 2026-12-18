@@ -9,7 +9,7 @@ jobs:
     steps:
       - name: Clone the Code
         run: echo "Cloning the Code" 
-  buid:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Build using Docker

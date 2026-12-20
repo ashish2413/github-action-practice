@@ -1,3 +1,4 @@
+# This code is for basically check linter
 from flask import Flask, render_template
 app = Flask(__name__)
 
